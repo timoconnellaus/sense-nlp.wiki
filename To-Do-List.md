@@ -4,5 +4,9 @@ New Features:
 - [ ] Format HTML nicely using a bootstrap text field
 - [ ] Dynamically apply filter as typing progresses
 - [ ] Save value entered instead of it being dropped when enter pressed
+- [ ] Incorporate feedback from SugarJS library about if the date was parsed and what it was parsed to.
+- [ ] Ability to pick a language
+- [ ] Set two variables for a date range
+- [ ] Make it work for full timestamps
 
 Bugs: 
